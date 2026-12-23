@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sneha Sadasivan | Flutter Developer</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <header id="home" class="page">
+    <img class="avatar" src="sneha.jpg.png" alt="">
+    <p class="badge">Open to work in Dubai</p>
+    <h1>Sneha Sadasivan</h1>
+    <p class="role">Flutter Developer at SACTIN Electronics LLP</p>
+    <div>
+      <a class="btn" href="https://www.linkedin.com/in/sneha6115">Connect on LinkedIn</a>
+      <a class="btn ghost" href="#projects">View projects</a>
+    </div>
+  </header>
+  <main>
+    <section id="projects" class="page">
+      <h2>Projects</h2>
+      <article class="card">
+        <p class="tag">School app</p>
+        <h3>School Management App</h3>
+        <p>App modules for student profiles, attendance, fees, timetable, user management and website photos.</p>
+      </article>
+      <article class="card">
+        <p class="tag">MCA project · May 2025</p>
+        <h3>Dialogix: AI Agent Zero Framework</h3>
+        <p>Developed an AI-powered agent framework to automate task execution and workflow management.</p>
+        <div class="chips"><span>Python</span><span>React.js</span></div>
+      </article>
+      <article class="card">
+        <p class="tag">BCA project · Apr 2024</p>
+        <h3>EarlyDiagnosis</h3>
+        <p>Built an Android app for mental health assistance, including its interfaces and a backend that lets staff update data.</p>
+        <div class="chips"><span>Android Studio</span><span>Python</span><span>SQL</span></div>
+      </article>
+    </section>
+    <section id="skills" class="page">
+      <h2>Skills</h2>
+      <div class="chips"><span>Flutter</span><span>Dart</span><span>Python</span><span>React.js</span><span>SQL</span><span>Android Studio</span></div>
+    </section>
+    <section id="education" class="page">
+      <h2>Education</h2>
+      <div class="timeline">
+        <p>Master of Computer Applications (MCA)</p>
+        <p>Bachelor of Computer Applications (BCA)</p>
+      </div>
+    </section>
+    <section id="experience" class="page">
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>Flutter Developer</h3>
+        <p class="tag">SACTIN Electronics LLP (Dec 2025 - Nov 2026)</p>
+        
+      </div>
+    </section>
+    <section id="contact" class="page">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/sneha6115">linkedin.com/in/sneha6115</a></p>
+        <p>Location: Kerala, India (open to work in Dubai)</p>
+        <p>phone no: +971528932428</p>
+        <p>Email : snehasadasivan2@gmail.com</p>
+      </div>
+    </section>
+  </main>
+  <footer>Sneha Sadasivan · Flutter Developer</footer>
+  <script>
+    const pages = document.querySelectorAll('.page');
+    const links = document.querySelectorAll('nav a');
+    function showPage() {
+      let id = location.hash.slice(1) || 'home';
+      if (!document.getElementById(id)) id = 'home';
+      pages.forEach(p => p.hidden = p.id !== id);
+      links.forEach(a => a.classList.toggle('active', a.hash === '#' + id));
+      scrollTo(0, 0);
+    }
+    addEventListener('hashchange', showPage);
+    showPage();
+  </script>
+</body>
+</html>
